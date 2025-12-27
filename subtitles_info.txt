@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] Dragon Ball Super Ep.90 BD 1080p x265 10bit Multi Audio ESubs
+
+Language: eng
+Title: Songs & Signs (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/082a4a50e95c3c8a_eng_0.ass
+Filename: 082a4a50e95c3c8a_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Closed Captions (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/ec04584ff067d4a5_eng_1.ass
+Filename: ec04584ff067d4a5_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Crunchyroll Subs (RH)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/466ec4874120c0de_eng_2.ass
+Filename: 466ec4874120c0de_eng_2.ass
+
+--------------------------------------------------------------------------------
+
